@@ -1,0 +1,25 @@
+# No customer data, caches or generated products
+**/.runtime/
+**/__pycache__/
+**/results/
+**/samples/
+**/coverage_input/
+**/Operator_QA*/
+**/Cluster_*/
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.dxf
+*.dwg
+*.las
+*.laz
+*.zip
+*.log
+*.sqlite
+*.xlsx
+*.pdf
+standalone/c7_fingerprints.json
+standalone/ATCO_DX_circuit_register_A02.csv
